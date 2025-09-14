@@ -1,38 +1,204 @@
-.App {
-  text-align: center;
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.back-button, .search-button {
+  background-color: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+input[type="text"] {
+  flex: 1;
+  padding: 8px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  margin: 0 5px;
+}
+
+.dish-section h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.dish-list {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+.summary {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: black;
   color: white;
+  text-align: center;
+  padding: 10px;
 }
 
-.App-link {
-  color: #61dafb;
+
+
+.App {
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+  min-height: 100vh;
+  padding: 20px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 4px; 
+  background-color: #fff;
+  width: 100%;
+  max-width: 80%;
+  padding: 5px 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.back-icon,
+.search-icon {
+  font-size: 18px;
+  color: #666;
+  cursor: pointer;
+  padding: 0 8px;
+  user-select: none;
+}
+.dish-group-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 8px 0;
+  color: #333;
+}
+
+
+
+
+.description-modal-backdrop {
+  position: fixed;
+  bottom: 0; 
+  left: 0;
+  width: 100%;
+  height: 100%; 
+  background: rgba(0, 0, 0, 0.5); 
+  display: flex;
+  justify-content: center;
+  align-items: flex-end; 
+  z-index: 1000;
+  overflow-y: auto;
+  padding: 0;
+}
+
+
+
+.description-modal-content {
+  background: #fff;
+  width: 360px;
+  max-height: 80%; 
+  border-radius: 20px 20px 0 0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  position: relative;
+  overflow-y: auto; 
+}
+
+
+.modal-dish-image {
+  width: 100%;
+  height: 150px; 
+  object-fit: cover;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  margin-bottom: 16px;
+}
+
+
+.modal-dish-details .title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  margin-bottom: 8px;
+}
+
+
+.modal-add-remove-btn {
+  padding: 4px 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.modal-add-remove-btn.add {
+  color: green;
+  border-color: green;
+}
+
+.modal-add-remove-btn.remove {
+  color: orange;
+  border-color: orange;
+}
+
+
+.modal-dish-details .dish-description {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 8px;
+  flex-shrink: 0;
+}
+
+
+.modal-ingredients {
+  font-size: 14px;
+  color: orange;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+
+.modal-close-btn {
+  padding: 10px;
+  font-size: 16px;
+  background-color: orange;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 16px; 
+}
+
+
+
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 2px;
 }

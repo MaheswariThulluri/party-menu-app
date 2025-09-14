@@ -1,0 +1,97 @@
+
+.ingredient-page {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff; 
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+
+.ingredient-header-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: #333;
+}
+
+
+.dish-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.dish-text h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.dish-text p {
+  font-size: 14px;
+  color: #555;
+}
+
+.dish-image img {
+  
+    max-width: 150px;
+  border-radius: 8px;
+}
+
+
+.ingredient-list-section h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.ingredient-list-section p {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.ingredient-list-section hr {
+  border: 0.5px solid #ddd;
+  margin-bottom: 12px;
+}
+
+
+.ingredient-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.ingredient-name {
+  font-weight: 500;
+}
+
+.ingredient-quantity {
+  font-weight: 400;
+  color: #333;
+}
+
+
+
